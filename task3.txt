@@ -1,0 +1,67 @@
+# Task 2 – Phishing Email Analysis Report
+
+## Objective
+To identify phishing characteristics in a suspicious email sample.
+
+---
+
+## Sample Email Overview
+The email claims to be from PayPal Security Team and warns about unusual activity in the account. It asks the user to click a link to verify the account within 24 hours.
+
+---
+
+## Phishing Indicators Identified
+
+### 1. Suspicious Sender Address
+The sender email is:
+support-paypal@secure-update.com
+
+This domain is not an official PayPal domain, indicating possible spoofing.
+
+---
+
+### 2. Urgent and Threatening Language
+The email uses phrases such as:
+- "Urgent!"
+- "Account Will Be Suspended"
+- "within 24 hours"
+- "permanent suspension"
+
+This creates fear and pressure to force quick action.
+
+---
+
+### 3. Suspicious Link
+The link provided:
+http://paypal-verification-alert.com/login
+
+This is not an official PayPal website and may lead to a fake login page designed to steal credentials.
+
+---
+
+### 4. Generic Greeting
+The email begins with:
+"Dear User"
+
+Legitimate companies usually address customers by their real names.
+
+---
+
+### 5. Social Engineering Techniques
+The attacker uses:
+- Fear tactics
+- Urgency
+- Impersonation of a trusted company
+
+These are common phishing strategies.
+
+---
+
+## Tools Used
+- Manual email inspection
+- Online research for domain verification
+
+---
+
+## Conclusion
+The email contains multiple phishing indicators including fake sender domain, suspicious link, urgent language, and social engineering tactics. Therefore, this email is a phishing attempt and should not be trusted.

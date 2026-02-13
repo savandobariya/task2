@@ -1,0 +1,14 @@
+From: support-paypal@secure-update.com
+Subject: Urgent! Your Account Will Be Suspended
+
+Dear User,
+
+We detected unusual activity in your account. 
+Click below to verify your account immediately:
+
+http://paypal-verification-alert.com/login
+
+If you do not verify within 24 hours, your account will be permanently suspended.
+
+Thank You,
+PayPal Security Team
